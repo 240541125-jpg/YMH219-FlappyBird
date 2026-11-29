@@ -24,3 +24,9 @@ C# ve Windows Forms kullanilarak gelistirilmis, nesne yonelimli (OOP) mimariye s
 1. Depoyu klonla: `git clone https://github.com/240541125-jpg/YMH219-FlappyBird.git`
 2. Cozum dosyasini **Visual Studio** ile ac.
 3. **Derle** (`Ctrl + Shift + B`) ve **`F5`** ile calistir.
+
+## Ekran Görüntüleri
+- **Oyun İçi:** ![Oyun İçi](<img width="783" height="592" alt="screenshotsoyun-ici png" src="https://github.com/user-attachments/assets/0c1b71e8-2945-4f4b-a828-712747756515" />
+)
+- **Oyun Bitti:** ![Oyun Bitti](<img width="783" height="592" alt="screenshotsoyun-bitti png" src="https://github.com/user-attachments/assets/aaa7762e-65d1-4acd-b472-e4b7aa3d6c3b" />
+)
