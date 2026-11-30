@@ -26,5 +26,5 @@ C# ve Windows Forms kullanilarak gelistirilmis, nesne yonelimli (OOP) mimariye s
 3. **Derle** (`Ctrl + Shift + B`) ve **`F5`** ile calistir.
 
 ## Ekran Görüntüleri
-- Oyun İçi: ![Oyun İçi](screenshots/01-oyun-ici.png)
-- Oyun Bitti: ![Oyun Bitti](screenshots/02-oyun-bitti.png)
+- Oyun İçi: ![Oyun İçi](screenshots/oyun-ici.png)
+- Oyun Bitti: ![Oyun Bitti](screenshots/oyun-bitti.png)
